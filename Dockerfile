@@ -7,11 +7,8 @@ WORKDIR /app
 # Copy package.json and package-lock.json to the /app directory
 COPY package.json package-lock.json ./
 
-# Install dependencies (ensure all dependencies are installed)
-# RUN npm install
-
-# Install dependencies  dotenv
-# RUN npm install dotenv
+# Install all dependencies (this will install dotenv and other dependencies)
+RUN npm install
 
 # Copy the rest of project files into this image
 COPY . .
