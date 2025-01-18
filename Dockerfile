@@ -11,7 +11,7 @@ COPY package.json package-lock.json ./
 # RUN npm install
 
 # Install dependencies  dotenv
-RUN npm install dotenv
+# RUN npm install dotenv
 
 # Copy the rest of project files into this image
 COPY . .
