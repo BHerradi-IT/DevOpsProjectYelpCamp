@@ -8,7 +8,7 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 
 # Install dependencies (ensure all dependencies are installed)
-RUN npm install
+# RUN npm install
 
 # Copy the rest of project files into this image
 COPY . .
